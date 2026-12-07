@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/hzqtc/cashd/releases/252155034",
-  "assets_url": "https://api.github.com/repos/hzqtc/cashd/releases/252155034/assets",
-  "upload_url": "https://uploads.github.com/repos/hzqtc/cashd/releases/252155034/assets{?name,label}",
-  "html_url": "https://github.com/hzqtc/cashd/releases/tag/0.1.5",
-  "id": 252155034,
+  "url": "https://api.github.com/repos/hzqtc/cashd/releases/471373677",
+  "assets_url": "https://api.github.com/repos/hzqtc/cashd/releases/471373677/assets",
+  "upload_url": "https://uploads.github.com/repos/hzqtc/cashd/releases/471373677/assets{?name,label}",
+  "html_url": "https://github.com/hzqtc/cashd/releases/tag/0.2.0",
+  "id": 471373677,
   "author": {
     "login": "hzqtc",
     "id": 494385,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPWz_t84PB5Sa",
-  "tag_name": "0.1.5",
+  "node_id": "RE_kwDOPWz_t84cGJdt",
+  "tag_name": "0.2.0",
   "target_commitish": "main",
-  "name": "0.1.5",
+  "name": "0.2.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2025-10-04T03:26:15Z",
-  "updated_at": "2025-10-04T03:26:47Z",
-  "published_at": "2025-10-04T03:26:47Z",
+  "created_at": "2026-12-06T15:22:01Z",
+  "updated_at": "2026-12-06T17:08:04Z",
+  "published_at": "2026-12-06T17:08:04Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/300367362",
-      "id": 300367362,
-      "node_id": "RA_kwDOPWz_t84R5z4C",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803765",
+      "id": 841803765,
+      "node_id": "RA_kwDOPWz_t84yLOf1",
       "name": "cashd-darwin-amd64.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3268875,
-      "digest": "sha256:584189ac6be2e330822b7fb238f53712f0306d5e93dc1c7e3c2c0ff6b9a0f760",
-      "download_count": 14,
-      "created_at": "2025-10-04T03:26:45Z",
-      "updated_at": "2025-10-04T03:26:46Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.1.5/cashd-darwin-amd64.tar.gz"
+      "size": 3993805,
+      "digest": "sha256:1ecaaa9b3bd26272fc933c171df1f3a05df54962003124805f3f4b6a29ec4001",
+      "download_count": 1,
+      "created_at": "2026-12-06T17:08:02Z",
+      "updated_at": "2026-12-06T17:08:03Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-amd64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/300367364",
-      "id": 300367364,
-      "node_id": "RA_kwDOPWz_t84R5z4E",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803759",
+      "id": 841803759,
+      "node_id": "RA_kwDOPWz_t84yLOfv",
       "name": "cashd-darwin-arm64.tar.gz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3104684,
-      "digest": "sha256:b879a060fd9379b69de6cf00d55042293fccfcd9ebffd2504cae935b330ac639",
-      "download_count": 24,
-      "created_at": "2025-10-04T03:26:45Z",
-      "updated_at": "2025-10-04T03:26:46Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.1.5/cashd-darwin-arm64.tar.gz"
+      "size": 3747981,
+      "digest": "sha256:f06e319444fc0198469b4e79bbad13259d847a26ec75f00448c6a883864af536",
+      "download_count": 1,
+      "created_at": "2026-12-06T17:08:02Z",
+      "updated_at": "2026-12-06T17:08:03Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-arm64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/300367365",
-      "id": 300367365,
-      "node_id": "RA_kwDOPWz_t84R5z4F",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803768",
+      "id": 841803768,
+      "node_id": "RA_kwDOPWz_t84yLOf4",
       "name": "cashd-linux-amd64.tar.gz",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3268521,
-      "digest": "sha256:293d611213d1b77d6daa5416ed00a7f00031ccab2d93c2f71dae31855389e1ec",
-      "download_count": 393,
-      "created_at": "2025-10-04T03:26:45Z",
-      "updated_at": "2025-10-04T03:26:46Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.1.5/cashd-linux-amd64.tar.gz"
+      "size": 4013725,
+      "digest": "sha256:5c36dd280c01b92e7203736ae04c7e6eee94be273f2b028f3abd3b58090b40d2",
+      "download_count": 2,
+      "created_at": "2026-12-06T17:08:02Z",
+      "updated_at": "2026-12-06T17:08:03Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-amd64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/300367360",
-      "id": 300367360,
-      "node_id": "RA_kwDOPWz_t84R5z4A",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803764",
+      "id": 841803764,
+      "node_id": "RA_kwDOPWz_t84yLOf0",
       "name": "cashd-linux-arm64.tar.gz",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3035883,
-      "digest": "sha256:7da10e2977363c47f2ed11038a5628658257c03b15e5a40ae2e9f7adbebe00ac",
-      "download_count": 14,
-      "created_at": "2025-10-04T03:26:45Z",
-      "updated_at": "2025-10-04T03:26:46Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.1.5/cashd-linux-arm64.tar.gz"
+      "size": 3681303,
+      "digest": "sha256:cbe2ddbb7517b5cdd994a3c975847c6e79bf4b357e0c0a8ec14cf5e7fc38a7af",
+      "download_count": 1,
+      "created_at": "2026-12-06T17:08:02Z",
+      "updated_at": "2026-12-06T17:08:03Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-arm64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/300367363",
-      "id": 300367363,
-      "node_id": "RA_kwDOPWz_t84R5z4D",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803767",
+      "id": 841803767,
+      "node_id": "RA_kwDOPWz_t84yLOf3",
       "name": "checksum.txt",
       "label": "",
       "uploader": {
@@ -210,14 +210,14 @@
       "content_type": "text/plain; charset=utf-8",
       "state": "uploaded",
       "size": 366,
-      "digest": "sha256:00fd8ceb461d5c251b902010689bd51dbc48df2313bd72a3b58824ab24e817b4",
-      "download_count": 9,
-      "created_at": "2025-10-04T03:26:45Z",
-      "updated_at": "2025-10-04T03:26:45Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.1.5/checksum.txt"
+      "digest": "sha256:f0f6769ad7fbf3d52fc5135bd7f7e92f71e5abeb1a32ef96f8c90cc89dbea3c1",
+      "download_count": 1,
+      "created_at": "2026-12-06T17:08:02Z",
+      "updated_at": "2026-12-06T17:08:02Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/checksum.txt"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/hzqtc/cashd/tarball/0.1.5",
-  "zipball_url": "https://api.github.com/repos/hzqtc/cashd/zipball/0.1.5",
-  "body": "- minor optimization and fixes\n"
+  "tarball_url": "https://api.github.com/repos/hzqtc/cashd/tarball/0.2.0",
+  "zipball_url": "https://api.github.com/repos/hzqtc/cashd/zipball/0.2.0",
+  "body": "0.2.0 release: bug fixes and code refactors\n"
 }
