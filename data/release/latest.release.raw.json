@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4013725,
       "digest": "sha256:5c36dd280c01b92e7203736ae04c7e6eee94be273f2b028f3abd3b58090b40d2",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-06T17:08:02Z",
       "updated_at": "2026-12-06T17:08:03Z",
       "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-amd64.tar.gz"
