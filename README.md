@@ -14,11 +14,11 @@ x install cashd
 
 ## Code insight
 
-Total: **3,224** lines of code across **34** files in the top 5 languages.
+Total: **3,463** lines of code across **34** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,172 | 89 | 484 | 31 |
+| Go | 3,411 | 90 | 508 | 31 |
 | Makefile | 41 | 0 | 10 | 1 |
 | Json | 11 | 0 | 0 | 1 |
 | Markdown | 0 | 118 | 53 | 1 |
@@ -30,38 +30,38 @@ Total: **3,224** lines of code across **34** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.2.0` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Latest**: `0.3.0` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 60 · **Forks**: 0 · **Open issues**: 1 · **Contributors**: 1
+- **Stars**: 59 · **Forks**: 0 · **Open issues**: 1 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 117
+- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 131
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 15 |
-| last60d | 2026-10-09 | 1 | 0 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-09 | 1 | 0 | 0 | 0 | 0 | 15 |
-| last180d | 2026-06-11 | 1 | 0 | 0 | 0 | 0 | 15 |
-| 360d | 2025-12-13 | 1 | 0 | 0 | 0 | 0 | 16 |
-| last720d | 2024-12-18 | 7 | 0 | 0 | 0 | 1 | 117 |
+| 30d | 2026-11-09 | 2 | 0 | 0 | 0 | 0 | 29 |
+| last60d | 2026-10-10 | 2 | 0 | 0 | 0 | 0 | 29 |
+| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 29 |
+| last180d | 2026-06-12 | 2 | 0 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-14 | 2 | 0 | 0 | 0 | 0 | 30 |
+| last720d | 2024-12-19 | 8 | 0 | 0 | 0 | 1 | 131 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cashd-darwin-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-amd64.tar.gz) | 3.8 MiB | `native/darwin/x64` |
-| [cashd-darwin-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
-| [cashd-linux-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-amd64.tar.gz) | 3.8 MiB | `native/linux/x64` |
-| [cashd-linux-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-arm64.tar.gz) | 3.5 MiB | `native/linux/arm64` |
-| [checksum.txt](https://github.com/hzqtc/cashd/releases/download/0.2.0/checksum.txt) | 366 B | `other` |
+| [cashd-darwin-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-darwin-amd64.tar.gz) | 3.8 MiB | `native/darwin/x64` |
+| [cashd-darwin-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-darwin-arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
+| [cashd-linux-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-linux-amd64.tar.gz) | 3.8 MiB | `native/linux/x64` |
+| [cashd-linux-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-linux-arm64.tar.gz) | 3.5 MiB | `native/linux/arm64` |
+| [checksum.txt](https://github.com/hzqtc/cashd/releases/download/0.3.0/checksum.txt) | 366 B | `other` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for cashd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:33:15Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:14:46Z._

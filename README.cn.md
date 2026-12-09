@@ -14,11 +14,11 @@ x install cashd
 
 ## 代码洞察
 
-合计: **3,224** 行代码（覆盖前 5 种语言、共 **34** 个文件）。
+合计: **3,463** 行代码（覆盖前 5 种语言、共 **34** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 3,172 | 89 | 484 | 31 |
+| Go | 3,411 | 90 | 508 | 31 |
 | Makefile | 41 | 0 | 10 | 1 |
 | Json | 11 | 0 | 0 | 1 |
 | Markdown | 0 | 118 | 53 | 1 |
@@ -30,38 +30,38 @@ x install cashd
 
 ## 发布
 
-- **最新版本**: `0.2.0` (2026-12-06)
-- **最近提交**: 2026-12-06
+- **最新版本**: `0.3.0` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 60 · **Fork**: 0 · **开放 issue**: 1 · **贡献者**: 1
+- **Star**: 59 · **Fork**: 0 · **开放 issue**: 1 · **贡献者**: 1
 
 ## 累计统计
 
-- **发布数**: 7 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 1 · **提交数**: 117
+- **发布数**: 8 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 1 · **提交数**: 131
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 15 |
-| last60d | 2026-10-09 | 1 | 0 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-09 | 1 | 0 | 0 | 0 | 0 | 15 |
-| last180d | 2026-06-11 | 1 | 0 | 0 | 0 | 0 | 15 |
-| 360d | 2025-12-13 | 1 | 0 | 0 | 0 | 0 | 16 |
-| last720d | 2024-12-18 | 7 | 0 | 0 | 0 | 1 | 117 |
+| 30d | 2026-11-09 | 2 | 0 | 0 | 0 | 0 | 29 |
+| last60d | 2026-10-10 | 2 | 0 | 0 | 0 | 0 | 29 |
+| 90d | 2026-09-10 | 2 | 0 | 0 | 0 | 0 | 29 |
+| last180d | 2026-06-12 | 2 | 0 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-14 | 2 | 0 | 0 | 0 | 0 | 30 |
+| last720d | 2024-12-19 | 8 | 0 | 0 | 0 | 1 | 131 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cashd-darwin-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-amd64.tar.gz) | 3.8 MiB | `native/darwin/x64` |
-| [cashd-darwin-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
-| [cashd-linux-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-amd64.tar.gz) | 3.8 MiB | `native/linux/x64` |
-| [cashd-linux-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-arm64.tar.gz) | 3.5 MiB | `native/linux/arm64` |
-| [checksum.txt](https://github.com/hzqtc/cashd/releases/download/0.2.0/checksum.txt) | 366 B | `other` |
+| [cashd-darwin-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-darwin-amd64.tar.gz) | 3.8 MiB | `native/darwin/x64` |
+| [cashd-darwin-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-darwin-arm64.tar.gz) | 3.6 MiB | `native/darwin/arm64` |
+| [cashd-linux-amd64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-linux-amd64.tar.gz) | 3.8 MiB | `native/linux/x64` |
+| [cashd-linux-arm64.tar.gz](https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-linux-arm64.tar.gz) | 3.5 MiB | `native/linux/arm64` |
+| [checksum.txt](https://github.com/hzqtc/cashd/releases/download/0.3.0/checksum.txt) | 366 B | `other` |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ cashd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T12:33:15Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:14:46Z._
