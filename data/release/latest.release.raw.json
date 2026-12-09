@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/hzqtc/cashd/releases/471373677",
-  "assets_url": "https://api.github.com/repos/hzqtc/cashd/releases/471373677/assets",
-  "upload_url": "https://uploads.github.com/repos/hzqtc/cashd/releases/471373677/assets{?name,label}",
-  "html_url": "https://github.com/hzqtc/cashd/releases/tag/0.2.0",
-  "id": 471373677,
+  "url": "https://api.github.com/repos/hzqtc/cashd/releases/474770234",
+  "assets_url": "https://api.github.com/repos/hzqtc/cashd/releases/474770234/assets",
+  "upload_url": "https://uploads.github.com/repos/hzqtc/cashd/releases/474770234/assets{?name,label}",
+  "html_url": "https://github.com/hzqtc/cashd/releases/tag/0.3.0",
+  "id": 474770234,
   "author": {
     "login": "hzqtc",
     "id": 494385,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPWz_t84cGJdt",
-  "tag_name": "0.2.0",
+  "node_id": "RE_kwDOPWz_t84cTGs6",
+  "tag_name": "0.3.0",
   "target_commitish": "main",
-  "name": "0.2.0",
+  "name": "0.3.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-06T15:22:01Z",
-  "updated_at": "2026-12-06T17:08:04Z",
-  "published_at": "2026-12-06T17:08:04Z",
+  "created_at": "2026-12-09T06:29:23Z",
+  "updated_at": "2026-12-09T06:30:50Z",
+  "published_at": "2026-12-09T06:30:50Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803765",
-      "id": 841803765,
-      "node_id": "RA_kwDOPWz_t84yLOf1",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/854070457",
+      "id": 854070457,
+      "node_id": "RA_kwDOPWz_t84y6BS5",
       "name": "cashd-darwin-amd64.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3993805,
-      "digest": "sha256:1ecaaa9b3bd26272fc933c171df1f3a05df54962003124805f3f4b6a29ec4001",
+      "size": 4008778,
+      "digest": "sha256:780b0dcd6ddd7e7c8dfc93a2dd19865a394696737ac0e94cb2ba742b76d28a98",
       "download_count": 1,
-      "created_at": "2026-12-06T17:08:02Z",
-      "updated_at": "2026-12-06T17:08:03Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-amd64.tar.gz"
+      "created_at": "2026-12-09T06:30:47Z",
+      "updated_at": "2026-12-09T06:30:49Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-darwin-amd64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803759",
-      "id": 841803759,
-      "node_id": "RA_kwDOPWz_t84yLOfv",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/854070456",
+      "id": 854070456,
+      "node_id": "RA_kwDOPWz_t84y6BS4",
       "name": "cashd-darwin-arm64.tar.gz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3747981,
-      "digest": "sha256:f06e319444fc0198469b4e79bbad13259d847a26ec75f00448c6a883864af536",
+      "size": 3760948,
+      "digest": "sha256:9cd4d2426a26988bf3879963f0915c559f3877fdf0679a45ecd62c8b491f3ac0",
       "download_count": 1,
-      "created_at": "2026-12-06T17:08:02Z",
-      "updated_at": "2026-12-06T17:08:03Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-darwin-arm64.tar.gz"
+      "created_at": "2026-12-09T06:30:47Z",
+      "updated_at": "2026-12-09T06:30:49Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-darwin-arm64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803768",
-      "id": 841803768,
-      "node_id": "RA_kwDOPWz_t84yLOf4",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/854070459",
+      "id": 854070459,
+      "node_id": "RA_kwDOPWz_t84y6BS7",
       "name": "cashd-linux-amd64.tar.gz",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 4013725,
-      "digest": "sha256:5c36dd280c01b92e7203736ae04c7e6eee94be273f2b028f3abd3b58090b40d2",
-      "download_count": 5,
-      "created_at": "2026-12-06T17:08:02Z",
-      "updated_at": "2026-12-06T17:08:03Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-amd64.tar.gz"
+      "size": 4027870,
+      "digest": "sha256:4b8b796c4d2dd8031593dddb3d9a3ed5eb867ae81aad95e859a9ae4f63dcb5cd",
+      "download_count": 1,
+      "created_at": "2026-12-09T06:30:47Z",
+      "updated_at": "2026-12-09T06:30:49Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-linux-amd64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803764",
-      "id": 841803764,
-      "node_id": "RA_kwDOPWz_t84yLOf0",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/854070455",
+      "id": 854070455,
+      "node_id": "RA_kwDOPWz_t84y6BS3",
       "name": "cashd-linux-arm64.tar.gz",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 3681303,
-      "digest": "sha256:cbe2ddbb7517b5cdd994a3c975847c6e79bf4b357e0c0a8ec14cf5e7fc38a7af",
+      "size": 3694616,
+      "digest": "sha256:7c17f65db2a21efc593d668983ffc86011bd0f302ff7f676ba6522db892e74c0",
       "download_count": 1,
-      "created_at": "2026-12-06T17:08:02Z",
-      "updated_at": "2026-12-06T17:08:03Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/cashd-linux-arm64.tar.gz"
+      "created_at": "2026-12-09T06:30:47Z",
+      "updated_at": "2026-12-09T06:30:49Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.3.0/cashd-linux-arm64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/841803767",
-      "id": 841803767,
-      "node_id": "RA_kwDOPWz_t84yLOf3",
+      "url": "https://api.github.com/repos/hzqtc/cashd/releases/assets/854070454",
+      "id": 854070454,
+      "node_id": "RA_kwDOPWz_t84y6BS2",
       "name": "checksum.txt",
       "label": "",
       "uploader": {
@@ -210,14 +210,14 @@
       "content_type": "text/plain; charset=utf-8",
       "state": "uploaded",
       "size": 366,
-      "digest": "sha256:f0f6769ad7fbf3d52fc5135bd7f7e92f71e5abeb1a32ef96f8c90cc89dbea3c1",
+      "digest": "sha256:4ced41500ab6fc43b4df922d869bb70fa8bc26b93aca05f6d3e9090b3dbb49e1",
       "download_count": 1,
-      "created_at": "2026-12-06T17:08:02Z",
-      "updated_at": "2026-12-06T17:08:02Z",
-      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.2.0/checksum.txt"
+      "created_at": "2026-12-09T06:30:47Z",
+      "updated_at": "2026-12-09T06:30:48Z",
+      "browser_download_url": "https://github.com/hzqtc/cashd/releases/download/0.3.0/checksum.txt"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/hzqtc/cashd/tarball/0.2.0",
-  "zipball_url": "https://api.github.com/repos/hzqtc/cashd/zipball/0.2.0",
-  "body": "0.2.0 release: bug fixes and code refactors\n"
+  "tarball_url": "https://api.github.com/repos/hzqtc/cashd/tarball/0.3.0",
+  "zipball_url": "https://api.github.com/repos/hzqtc/cashd/zipball/0.3.0",
+  "body": "# cashd 0.3.0\n\n## ✨ New Features & UX Improvements\n\n- **Responsive table layout:** Cap `Summary` and `Insights` panel widths and dynamically expand `Account`, `Category`, and `Description` columns to use available terminal width.\n- **Account & Category drill-down:** Press `Enter` in the Accounts or Categories view to jump directly to the Transactions view pre-filtered for the selected item.\n- **Net cash flow & savings rate:** Display color-coded Net (`Income - Expense`) and savings rate percentage in both `Summary` and `Insights`.\n- **Live incremental search & match count:** Filter transactions as you type in the search bar and display `Summary (matched/total)` when filtered.\n- **Duplicate highlighting & quick filter:** Style duplicate transaction rows with a subtle rose tint and add a `d` shortcut in the Transactions view to toggle duplicates-only mode\n  (cleared with `esc`).\n\n## 🐛 Bug Fixes\n\n- **Ledger parser:** Reset per-transaction state on new headers (preventing transfers from inheriting previous transaction metadata), emit only valid 2-posting transactions, and support\n  `-$` / `$-` amounts, multi-level accounts (e.g. `expenses:food:dining`), and `liabilities:`.\n- **Table scrolling on filter:** Reset cursor and viewport offset when table rows shrink so filtering while scrolled down no longer renders an empty table.\n- **Time-series chart:** Guard against uninitialized resize and non-positive dimensions on small terminals, and use ISO week-year for weekly axis labels.\n- **Category aggregation:** Key categories by both transaction type and name so Income and Expense categories with the same name do not collide.\n- **Search & duplicate detection:** Require digits after `m:>` / `m:<`, evaluate `d:>YYYY` and `d:>YYYY-MM` after the end of the specified period, ignore `ctrl+s` on an empty search\n  query, and reset `IsDuplicate` on the first transaction.\n- **Titled borders:** Use display width and rune-safe truncation for UTF-8 titles.\n\n## 🔧 Other Improvements\n\n- Pre-compile CSV `account_type_from_name` regexes deterministically once on config load instead of per row.\n- Fix `make test` to run `go test ./...`.\n- Fix minor UI typos (`categories`, `transactions`).\n"
 }
