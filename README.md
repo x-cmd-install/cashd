@@ -31,7 +31,7 @@ Total: **3,463** lines of code across **34** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.3.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 5
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **3,463** lines of code across **34** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 131
+- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 0 | 0 | 0 | 0 | 29 |
-| last60d | 2026-10-11 | 2 | 0 | 0 | 0 | 0 | 29 |
-| 90d | 2026-09-11 | 2 | 0 | 0 | 0 | 0 | 29 |
-| last180d | 2026-06-13 | 2 | 0 | 0 | 0 | 0 | 29 |
-| 360d | 2025-12-15 | 2 | 0 | 0 | 0 | 0 | 30 |
-| last720d | 2024-12-20 | 8 | 0 | 0 | 0 | 1 | 131 |
+| 30d | 2026-11-11 | 2 | 0 | 0 | 0 | 0 | 30 |
+| last60d | 2026-10-12 | 2 | 0 | 0 | 0 | 0 | 30 |
+| 90d | 2026-09-12 | 2 | 0 | 0 | 0 | 0 | 30 |
+| last180d | 2026-06-14 | 2 | 0 | 0 | 0 | 0 | 30 |
+| 360d | 2025-12-16 | 2 | 0 | 0 | 0 | 0 | 31 |
+| last720d | 2024-12-21 | 8 | 0 | 0 | 0 | 1 | 132 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for cashd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:25:20Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:16:09Z._
