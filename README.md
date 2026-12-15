@@ -21,7 +21,7 @@ Total: **3,463** lines of code across **34** files in the top 5 languages.
 | Go | 3,411 | 90 | 508 | 31 |
 | Makefile | 41 | 0 | 10 | 1 |
 | Json | 11 | 0 | 0 | 1 |
-| Markdown | 0 | 118 | 53 | 1 |
+| Markdown | 0 | 126 | 55 | 1 |
 
 ## Source
 
@@ -31,7 +31,7 @@ Total: **3,463** lines of code across **34** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.3.0` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 5
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **3,463** lines of code across **34** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 132
+- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 0 | 0 | 0 | 0 | 30 |
-| last60d | 2026-10-15 | 2 | 0 | 0 | 0 | 0 | 30 |
-| 90d | 2026-09-15 | 2 | 0 | 0 | 0 | 0 | 30 |
-| last180d | 2026-06-17 | 2 | 0 | 0 | 0 | 0 | 30 |
-| 360d | 2025-12-19 | 2 | 0 | 0 | 0 | 0 | 31 |
-| last720d | 2024-12-24 | 8 | 0 | 0 | 0 | 1 | 132 |
+| 30d | 2026-11-15 | 2 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-16 | 2 | 0 | 0 | 0 | 0 | 31 |
+| 90d | 2026-09-16 | 2 | 0 | 0 | 0 | 0 | 31 |
+| last180d | 2026-06-18 | 2 | 0 | 0 | 0 | 0 | 31 |
+| 360d | 2025-12-20 | 2 | 0 | 0 | 0 | 0 | 32 |
+| last720d | 2024-12-25 | 8 | 0 | 0 | 0 | 1 | 133 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for cashd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:35:10Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:47:03Z._
