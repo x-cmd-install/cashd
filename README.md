@@ -46,12 +46,12 @@ Total: **3,463** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 0 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-16 | 2 | 0 | 0 | 0 | 0 | 31 |
-| 90d | 2026-09-16 | 2 | 0 | 0 | 0 | 0 | 31 |
-| last180d | 2026-06-18 | 2 | 0 | 0 | 0 | 0 | 31 |
-| 360d | 2025-12-20 | 2 | 0 | 0 | 0 | 0 | 32 |
-| last720d | 2024-12-25 | 8 | 0 | 0 | 0 | 1 | 133 |
+| 30d | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-17 | 2 | 0 | 0 | 0 | 0 | 31 |
+| 90d | 2026-09-17 | 2 | 0 | 0 | 0 | 0 | 31 |
+| last180d | 2026-06-19 | 2 | 0 | 0 | 0 | 0 | 31 |
+| 360d | 2025-12-21 | 2 | 0 | 0 | 0 | 0 | 32 |
+| last720d | 2024-12-26 | 8 | 0 | 0 | 0 | 1 | 133 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for cashd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:47:03Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:19:40Z._
